@@ -52,7 +52,7 @@ export const General_10933: Unit = {
     otherVersion: [],
     initHP: 1906,
     initATK: 531,
-    puzzle: [ PuzzleCode.HUMAN_ANYA ],
+    puzzle: [ PuzzleCode.HUMAN_ANYA, PuzzleCode.EVENT_2026_XMAS_2 ],
     outfits: [],
     voiceSet: UnitVoice[UnitCode.anya],
     voiceException: [ 

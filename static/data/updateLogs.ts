@@ -2,6 +2,26 @@ import { UpdateLogs } from '@/interface/updateLogs';
 import { Locale, LogGroup, LogType, UnitCode, FanartOwner, PuzzleCode } from '@/plugins/utils/enums';
 const events: UpdateLogs[] = [
     {
+        version: 'ver.beta-0.10.2',
+        logs: [
+            {
+                type: LogType.NEW,
+                group: LogGroup.UNIT,
+                unitList: [ UnitCode.x_caesar, UnitCode.x_salucia, UnitCode.xx_salina, UnitCode.x_shiro ]
+            },
+            {
+                type: LogType.NEW,
+                group: LogGroup.EVENT,
+                eventList: [ '0242', '0243', '0244' ]
+            },
+            {
+                type: LogType.NEW,
+                group: LogGroup.PUZZLE,
+                puzzleList: [ PuzzleCode.EVENT_2026_XMAS_1, PuzzleCode.EVENT_2026_XMAS_2 ]
+            },
+        ]
+    },
+    {
         version: 'ver.beta-0.10.1',
         logs: [
             {

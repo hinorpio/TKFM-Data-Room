@@ -373,6 +373,8 @@ export enum PuzzleCode {
     EVENT_2026_SUMMER_2 = 'EVENT_2026_SUMMER_2',
     EVENT_2026_SUMMER_3 = 'EVENT_2026_SUMMER_3',
     EVENT_2026_SUMMER_4 = 'EVENT_2026_SUMMER_4',
+    EVENT_2026_XMAS_1 = 'EVENT_2026_XMAS_1',
+    EVENT_2026_XMAS_2 = 'EVENT_2026_XMAS_2',
     HUMAN_SARIA = 'HUMAN_SARIA',
     HUMAN_PETRA = 'HUMAN_PETRA',
     HUMAN_KIKYOU = 'HUMAN_KIKYOU',
@@ -656,4 +658,8 @@ export enum UnitCode {
     h_bedard = 'SSR-186',
     aramis = 'SSR-187',
     herschel = 'SSR-188',
+    x_caesar = 'SSR-189',
+    x_salucia = 'SSR-190',
+    xx_salina = 'SSR-191',
+    x_shiro = 'SSR-192',
 }

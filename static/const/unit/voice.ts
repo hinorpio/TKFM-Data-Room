@@ -346,6 +346,10 @@ const SSR = {
     [UnitCode.h_bedard]: getUnitVoicePath('10215'),
     [UnitCode.aramis]: getUnitVoicePath('10216'),
     [UnitCode.herschel]: getUnitVoicePath('10217'),
+    [UnitCode.x_caesar]: getUnitVoicePath('10218'),
+    [UnitCode.x_salucia]: getUnitVoicePath('10219'),
+    [UnitCode.xx_salina]: getUnitVoicePath('10220'),
+    [UnitCode.x_shiro]: getUnitVoicePath('10221'),
 }
 
 export const Voice = {

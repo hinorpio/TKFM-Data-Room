@@ -242,6 +242,10 @@ import { SkillSet_10214 } from "./SSR-185";
 import { SkillSet_10215 } from "./SSR-186";
 import { SkillSet_10216 } from "./SSR-187";
 import { SkillSet_10217 } from "./SSR-188";
+import { SkillSet_10218 } from "./SSR-189";
+import { SkillSet_10219 } from "./SSR-190";
+import { SkillSet_10220 } from "./SSR-191";
+import { SkillSet_10221 } from "./SSR-192";
 
 const N: { [key in UnitCode]?: SkillSet[] } = {
     [UnitCode.saria]: SkillSet_10901,
@@ -494,6 +498,10 @@ const SSR: { [key in UnitCode]?: SkillSet[] } = {
     [UnitCode.h_bedard]: SkillSet_10215,
     [UnitCode.aramis]: SkillSet_10216,
     [UnitCode.herschel]: SkillSet_10217,
+    [UnitCode.x_caesar]: SkillSet_10218,
+    [UnitCode.x_salucia]: SkillSet_10219,
+    [UnitCode.xx_salina]: SkillSet_10220,
+    [UnitCode.x_shiro]: SkillSet_10221,
 }
 
 export const UnitSkillSet: { [key in UnitCode]?: SkillSet[] } = {

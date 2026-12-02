@@ -44,7 +44,7 @@ export const General_10130: Unit = {
     selection: UnitSelection[UnitCode.salina],
     clothes: UnitFullImage[UnitCode.salina],
     tagList: [],
-    otherVersion: [],
+    otherVersion: [ UnitCode.xx_salina ],
     initHP: 3856,
     initATK: 913.6,
     puzzle: [ PuzzleCode.EVENT_2023_XMAS_1 ],

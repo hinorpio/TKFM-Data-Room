@@ -254,3 +254,6 @@ export const EVENT_0238 = getEventBannerPath('ln30238');
 export const EVENT_0239 = getEventBannerPath('ln30239');
 export const EVENT_0240 = getEventBannerPath('ln30240');
 export const EVENT_0241 = getEventBannerPath('ln30241');
+export const EVENT_0242 = getEventBannerPath('ln30242');
+export const EVENT_0243 = getEventBannerPath('ln30243');
+export const EVENT_0244 = getEventBannerPath('ln30244');

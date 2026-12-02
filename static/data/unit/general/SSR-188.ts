@@ -1,4 +1,4 @@
-import { Locale, Rarity, Element, Position, PotentialType, UnitCode } from '@/plugins/utils/enums';
+import { Locale, Rarity, Element, Position, PotentialType, UnitCode, PuzzleCode } from '@/plugins/utils/enums';
 import { UnitEssence, UnitSelection, UnitFullImage, UnitVoice } from '~/static/const';
 import { Unit } from '@/interface/unit';
 
@@ -47,7 +47,7 @@ export const General_10217: Unit = {
     otherVersion: [],
     initHP: 4686.4,
     initATK: 788.8,
-    puzzle: [],
+    puzzle: [ PuzzleCode.EVENT_2026_XMAS_2 ],
     outfits: [],
     voiceSet: UnitVoice[UnitCode.herschel],
     voiceException: [

@@ -51,7 +51,7 @@ export const General_10021: Unit = {
         TagID.OTHER_RECOVERY,
         TagID.OTHER_SUPPORT,
     ],
-    otherVersion: [ UnitCode.h_shiro ],
+    otherVersion: [ UnitCode.h_shiro, UnitCode.x_shiro ],
     initHP: 3668.8,
     initATK: 872,
     puzzle: [ PuzzleCode.EVENT_2024_XMAS_2 ],

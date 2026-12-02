@@ -257,6 +257,10 @@ const SSR = {
     [UnitCode.h_bedard]: getUnitSelectionPath('10215'),
     [UnitCode.aramis]: getUnitSelectionPath('10216'),
     [UnitCode.herschel]: getUnitSelectionPath('10217'),
+    [UnitCode.x_caesar]: getUnitSelectionPath('10218'),
+    [UnitCode.x_salucia]: getUnitSelectionPath('10219'),
+    [UnitCode.xx_salina]: getUnitSelectionPath('10220'),
+    [UnitCode.x_shiro]: getUnitSelectionPath('10221'),
 }
 
 export const Selection = {

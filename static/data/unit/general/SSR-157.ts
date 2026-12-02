@@ -44,7 +44,7 @@ export const General_10186: Unit = {
     selection: UnitSelection[UnitCode.m_salucia],
     clothes: UnitFullImage[UnitCode.m_salucia],
     tagList: [],
-    otherVersion: [ UnitCode.salucia, UnitCode.h_salucia, UnitCode.ny_salucia, UnitCode.s_salucia ],
+    otherVersion: [ UnitCode.salucia, UnitCode.h_salucia, UnitCode.ny_salucia, UnitCode.s_salucia, UnitCode.x_salucia ],
     initHP: 4619.2,
     initATK: 763.2,
     puzzle: [],

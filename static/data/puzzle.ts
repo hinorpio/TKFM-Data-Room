@@ -471,6 +471,32 @@ const puzzles: Puzzle[] = [
         fullImage: PuzzleImage.EVENT_2026_SUMMER_4,
     },
     {
+        code: PuzzleCode.EVENT_2026_XMAS_1,
+        type: PuzzleType.EVENT,
+        preview: PuzzlePreview.EVENT_2026_XMAS_1,
+        name: {
+            [Locale.tc]: `凱薩的性誕禮物`,
+            [Locale.sc]: `凯萨的性诞礼物`,
+            [Locale.en]: `Caesar's Sexmas Gift`,
+            [Locale.jp]: `シーザーのセックスマスプレゼント`,
+            [Locale.kr]: `시저의 크리스마스 선물`
+        },
+        fullImage: PuzzleImage.EVENT_2026_XMAS_1,
+    },
+    {
+        code: PuzzleCode.EVENT_2026_XMAS_2,
+        type: PuzzleType.EVENT,
+        preview: PuzzlePreview.EVENT_2026_XMAS_2,
+        name: {
+            [Locale.tc]: `久違的烤肉大會`,
+            [Locale.sc]: `久违的烤肉大会`,
+            [Locale.en]: `Long-awaited BBQ Feast`,
+            [Locale.jp]: `久しぶりのBBQ大会`,
+            [Locale.kr]: `오랜만의 바비큐 파티`
+        },
+        fullImage: PuzzleImage.EVENT_2026_XMAS_2,
+    },
+    {
         code: PuzzleCode.HUMAN_SARIA,
         type: PuzzleType.HUMAN,
         preview: PuzzlePreview.HUMAN_SARIA,
