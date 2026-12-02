@@ -47,7 +47,7 @@ export const General_10023: Unit = {
     otherVersion: [],
     initHP: 4409.6,
     initATK: 800,
-    puzzle: [],
+    puzzle: [ PuzzleCode.EVENT_2026_XMAS_2 ],
     outfits: [],
     voiceSet: UnitVoice[UnitCode.belladonna],
     voiceException: [

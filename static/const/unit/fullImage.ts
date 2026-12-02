@@ -264,6 +264,10 @@ const SSR = {
     [UnitCode.h_bedard]: getUnitFullImagePath('10215'),
     [UnitCode.aramis]: getUnitFullImagePath('10216'),
     [UnitCode.herschel]: getUnitFullImagePath('10217'),
+    [UnitCode.x_caesar]: getUnitFullImagePath('10218'),
+    [UnitCode.x_salucia]: getUnitFullImagePath('10219'),
+    [UnitCode.xx_salina]: getUnitFullImagePath('10220'),
+    [UnitCode.x_shiro]: getUnitFullImagePath('10221'),
 }
 
 export const FullImage = {

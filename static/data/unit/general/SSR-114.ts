@@ -44,7 +44,7 @@ export const General_10144: Unit = {
     selection: UnitSelection[UnitCode.s_caesar],
     clothes: UnitFullImage[UnitCode.s_caesar],
     tagList: [],
-    otherVersion: [ UnitCode.f_caesar, UnitCode.n_caesar, UnitCode.ni_caesar ],
+    otherVersion: [ UnitCode.f_caesar, UnitCode.n_caesar, UnitCode.ni_caesar, UnitCode.x_caesar ],
     initHP: 3584,
     initATK: 984,
     puzzle: [ PuzzleCode.EVENT_2024_SUMMER_3 ],

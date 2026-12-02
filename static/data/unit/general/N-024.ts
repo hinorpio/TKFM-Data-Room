@@ -55,7 +55,7 @@ export const General_10921: Unit = {
     otherVersion: [],
     initHP: 1875,
     initATK: 540,
-    puzzle: [ PuzzleCode.HUMAN_MOLLY ],
+    puzzle: [ PuzzleCode.HUMAN_MOLLY, PuzzleCode.EVENT_2026_XMAS_2 ],
     outfits: [],
     voiceSet: UnitVoice[UnitCode.molly],
     voiceException: [ 

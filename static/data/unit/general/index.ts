@@ -243,6 +243,10 @@ import { General_10214 } from "./SSR-185";
 import { General_10215 } from "./SSR-186";
 import { General_10216 } from "./SSR-187";
 import { General_10217 } from "./SSR-188";
+import { General_10218 } from "./SSR-189";
+import { General_10219 } from "./SSR-190";
+import { General_10220 } from "./SSR-191";
+import { General_10221 } from "./SSR-192";
 
 
 const N: { [key in UnitCode]?: Unit } = {
@@ -496,6 +500,10 @@ const SSR: { [key in UnitCode]?: Unit } = {
     [UnitCode.h_bedard]: General_10215,
     [UnitCode.aramis]: General_10216,
     [UnitCode.herschel]: General_10217,
+    [UnitCode.x_caesar]: General_10218,
+    [UnitCode.x_salucia]: General_10219,
+    [UnitCode.xx_salina]: General_10220,
+    [UnitCode.x_shiro]: General_10221,
 }
 
 export const UnitGeneral: { [key in UnitCode]?: Unit } = {

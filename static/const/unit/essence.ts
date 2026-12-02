@@ -257,6 +257,10 @@ const SSR = {
     [UnitCode.h_bedard]: getUnitEssencePath('10215'),
     [UnitCode.aramis]: getUnitEssencePath('10216'),
     [UnitCode.herschel]: getUnitEssencePath('10217'),
+    [UnitCode.x_caesar]: getUnitEssencePath('10218'),
+    [UnitCode.x_salucia]: getUnitEssencePath('10219'),
+    [UnitCode.xx_salina]: getUnitEssencePath('10220'),
+    [UnitCode.x_shiro]: getUnitEssencePath('10221'),
 }
 
 export const Essence = {

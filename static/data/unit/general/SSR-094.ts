@@ -44,7 +44,7 @@ export const General_10126: Unit = {
     selection: UnitSelection[UnitCode.h_shiro],
     clothes: UnitFullImage[UnitCode.h_shiro],
     tagList: [],
-    otherVersion: [ UnitCode.shiro ],
+    otherVersion: [ UnitCode.shiro, UnitCode.x_shiro ],
     initHP: 3427.2,
     initATK: 1028.8,
     puzzle: [],

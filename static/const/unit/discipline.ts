@@ -239,6 +239,10 @@ const SSR = {
     [UnitCode.h_bedard]: getUnitDisplinePath('10215'),
     [UnitCode.aramis]: getUnitDisplinePath('10216'),
     [UnitCode.herschel]: getUnitDisplinePath('10217'),
+    [UnitCode.x_caesar]: getUnitDisplinePath('10218'),
+    [UnitCode.x_salucia]: getUnitDisplinePath('10219'),
+    [UnitCode.xx_salina]: getUnitDisplinePath('10220'),
+    [UnitCode.x_shiro]: getUnitDisplinePath('10221'),
 }
 
 export const DisciplinePreview = {

@@ -217,6 +217,10 @@ import { Discipline_10214 } from "./SSR-185";
 import { Discipline_10215 } from "./SSR-186";
 import { Discipline_10216 } from "./SSR-187";
 import { Discipline_10217 } from "./SSR-188";
+import { Discipline_10218 } from "./SSR-189";
+import { Discipline_10219 } from "./SSR-190";
+import { Discipline_10220 } from "./SSR-191";
+import { Discipline_10221 } from "./SSR-192";
 
 const R: { [key in UnitCode]?: Discipline[] } = {
     [UnitCode.irene]: Discipline_10801,
@@ -441,6 +445,10 @@ const SSR: { [key in UnitCode]?: Discipline[] } = {
     [UnitCode.h_bedard]: Discipline_10215,
     [UnitCode.aramis]: Discipline_10216,
     [UnitCode.herschel]: Discipline_10217,
+    [UnitCode.x_caesar]: Discipline_10218,
+    [UnitCode.x_salucia]: Discipline_10219,
+    [UnitCode.xx_salina]: Discipline_10220,
+    [UnitCode.x_shiro]: Discipline_10221,
 }
 
 export const UnitDiscipline: { [key in UnitCode]?: Discipline[] } = {
