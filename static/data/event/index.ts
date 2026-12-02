@@ -241,6 +241,9 @@ import EVENT_0238 from "./EVENT-0238";
 import EVENT_0239 from "./EVENT-0239";
 import EVENT_0240 from "./EVENT-0240";
 import EVENT_0241 from "./EVENT-0241";
+import EVENT_0242 from "./EVENT-0242";
+import EVENT_0243 from "./EVENT-0243";
+import EVENT_0244 from "./EVENT-0244";
 import EVENT_SPIRE_29 from "./EVENT-SPIRE-29";
 import EVENT_SPIRE_30 from "./EVENT-SPIRE-30";
 
@@ -273,6 +276,8 @@ import EVENT_TIMERIFT_026 from "./EVENT-TIMERIFT-026";
 import EVENT_TIMERIFT_027 from "./EVENT-TIMERIFT-027";
 
 const events: Event[][] = [
+    [ EVENT_0244 ],
+    [ EVENT_0242, EVENT_0243 ],
     [ EVENT_0241 ],
     [ EVENT_0239, EVENT_0240, EVENT_TIMERIFT_027 ],
     [ EVENT_0238 ],
