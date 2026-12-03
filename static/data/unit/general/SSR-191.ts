@@ -22,7 +22,7 @@ export const General_10220: Unit = {
     abbreviation: {
         [Locale.tc]: [ "光莎" ],
         [Locale.sc]: [ "光莎" ],
-        [Locale.en]: [ "XX.Salina" ],
+        [Locale.en]: [ "XX.Salina", "L.Salina" ],
         [Locale.jp]: [],
         [Locale.kr]: [ "크리나" ]
     },
